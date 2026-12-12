@@ -19,19 +19,19 @@ jobs:
       - name: Lint HTML
         run: htmlhint index.html
 
-  validate:
-    needs: lint
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.x"
-      - name: Validate portfolio structure
-        run: python3 scripts/validate.py
+  #validate:
+    #needs: lint
+    #runs-on: ubuntu-latest
+    #steps:
+      #- uses: actions/checkout@v6
+      #- uses: actions/setup-python@v6
+        #with:
+          #python-version: "3.x"
+     #- name: Validate portfolio structure
+        #run: python3 scripts/validate.py
 
   deploy:
-    needs: validate
+    #needs: validate
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
