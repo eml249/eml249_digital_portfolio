@@ -1,122 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-
+ 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Erik Lehmann</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
+ 
 <body>
-
+ 
   <header>
     <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#about">About Me</a>
+      <a href="#projects">Projects and Work Experience</a>
       <a href="#skills">Skills</a>
+      <a href="#photography">Photography</a>
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
-
+ 
   <main>
-
+ 
     <section id="about">
       <h2>About Me</h2>
-       <p>Hello! My name is Erik Lehmann, thank you for viewing my portfolio! I am from Pittsburgh, Pennsylvania I am passionate about video games, such as the Pokémon series, and board games, such as Root. 
-        I am also an amateur photographer, I particularly enjoy landscape and nature photography, and taking pictures of my two cats.</p>
-       <br>
-       <p>I am currently a junior double majoring in Computer Science and Political Science at the University of Pittsburgh, on track to graduate in the fall of 2028. I am particularly interested in expanding my knowledge of software engineering and cloud computing,
-        and I am also working on learning cybersecurity.</p>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-
-      <!-- Example project entry structure: copy, fill in, and add at least 2:
-      <div class="project">
-        <h3>Project Name</h3>
-        <p>What the project does, the technologies used, and what you learned.</p>
+      <div class="about-layout">
+        <div class="about-text">
+          <p>Hello! My name is Erik Lehmann, thank you for viewing my portfolio! I am from Pittsburgh, Pennsylvania I am passionate about video games, such as the Pokemon series, and board games, such as Root.
+            I am also an amateur photographer, I particularly enjoy landscape and nature photography, and taking pictures of my two cats.</p>
+          <p>I am currently a junior double majoring in Computer Science and Political Science at the University of Pittsburgh, on track to graduate in the fall of 2028. I am particularly interested in expanding my knowledge of software engineering and cloud computing,
+            and I am also working on learning cybersecurity. I have had some job experiences as a past, as a warehouse associate and in janitorial staff, but I look forward to broadening my horizons and gaining new experiences in the future.</p>
+          <p>If you would like to get in contact with me, feel free to email me at eriklehmann2007@gmail.com, or view my LinkedIn and GitHub pages as linked below.</p>
+        </div>
+        <div class="about-photos">
+          <figure class="about-photo">
+            <img class="portrait" src="images/erik.jpg" alt="erik">
+            <figcaption>Me in downtown Pittsburgh.</figcaption>
+          </figure>
+          <figure class="about-photo">
+            <img src="images/cats.jpg" alt="my two cats">
+            <figcaption>My two cats, Pixie(on top) and Bean(on the bottom).</figcaption>
+          </figure>
+        </div>
       </div>
-      -->
-      <div class = "Seat Saver">
+    </section>
+ 
+    <section id="projects">
+      <h2>Projects and Work Experience</h2>
+ 
+      <div class="project">
         <h3>Seat Saver</h3>
         <p>This is a group project in progress, it will allow students at the University of Pittsburgh to view, filter, and book study locations around campus. It is primarily built on
           React.js, Node.js, and connects to a MongoDB database. Although still in progress, this project has helped me learn how to set up a tech stack and set up and maintain a GitHub
-          workflow in a team setting and using branches and pull requests to implement new features. 
-        </p> 
-        <br>
-        <ul>
-        <h4>Technologies used:</h4>
-        <h5>Tech stack:</h5>
-        <li>HTML, CSS, Javascript</li>
-        <li>React.js, Node.js</li>
-        <li>MongoDB</li>
-        <br>
-        <h5>Workflow:</h5>
-        <li>GitHub</li>
-        <li>MongoDB Atlas</li>
+          workflow in a team setting and using branches and pull requests to implement new features.
+        </p>
+        <figure class="project-shot">
+          <img src="images/seatsaver-example.png" alt="screenshot of seat saver example">
+          <figcaption>Our project browser, showing an example of searching and filtering rooms.</figcaption>
+        </figure>
+        <ul class="plain-list">
+          <li><strong>Tech stack:</strong> HTML, CSS, Javascript, React.js, Node.js, MongoDB</li>
+          <li><strong>Workflow:</strong> GitHub, MongoDB Atlas</li>
         </ul>
       </div>
-      <br>
-      <div class = "Neighborhood Data Analysis">
+ 
+      <div class="project">
         <h3>Pittsburgh Neighborhood Data Analysis Project</h3>
         <p>This was a group project that parsed data in .csv database files, such as number of city owned buildings in a neighborhood, to select the best neighborhood out of the 90 in the city of Pittsburgh. We used Python and Pandas to parse databases
           and gather information, Seaborn to create charts with the gathered data, and Jupyter to put the charts and information together for our report, which we hosted on GitHub.</p>
-        <br>
-        <ul>
-        <h4>Technologies used:</h4>
-        <h5>Tech Stack:</h5>
-        <li>Python, Pandas, Seaborn</li>
-        <br>
-        <h5>Workflow:</h5>
-        <li>GitHub</li>
-        <li>Jupyter Notebook</li>
+        <figure class="project-shot">
+          <img src="images/neighborhood-facilities.png" alt="chart of the facilities in each neighborhood">
+          <figcaption>An example of one of our charts, sorting neighborhoods by the number of facilities they contain.</figcaption>
+        </figure>
+        <ul class="plain-list">
+          <li><strong>Tech stack:</strong> Python, Pandas, Seaborn</li>
+          <li><strong>Workflow:</strong> GitHub, Jupyter Notebook</li>
         </ul>
-        
       </div>
-
-  
-      <!-- TODO: Add at least 2 project entries using the structure above -->
+      <div class="job">
+        <div class="job-header">
+          <h3>Warehouse Associate</h3>
+          <span class="job-date">Summer 2026</span>
+        </div>
+        <p class="job-place">NTA Enterprise Inc., Pittsburgh, PA</p>
+        <ul class="job-details">
+          <li>Prepared, verified, and distributed orders of over 100 pallets to wholesale retailers</li>
+          <li>Catalogued accurate inventory count and location</li>
+          <li>Safely operated and maintained warehouse equipment</li>
+        </ul>
+      </div>
+ 
+      <div class="job">
+        <div class="job-header">
+          <h3>Summer Custodial Staff</h3>
+          <span class="job-date">Summer 2025</span>
+        </div>
+        <p class="job-place">Propel Schools, Pittsburgh, PA</p>
+        <ul class="job-details">
+          <li>Ensured cleanliness across a 60,000 square foot school building</li>
+          <li>Performed heavy cleaning, including mopping, sweeping, and glass cleaning</li>
+          <li>Coordinated with team to meet strict reopening deadlines</li>
+        </ul>
+      </div>
     </section>
-
+ 
     <section id="skills">
       <h2>Skills</h2>
-      <ul>
-        <h3>Programming Languages:</h3>
-        <li>HTML, CSS, Javascript</li>
-        <li>Java, Python, C</li>
-
-        <h3>Tools and Frameworks:</h3>
-        <li>GitHub, Unity, Jupyter, MongoDB Atlas</li>
-
-        <h3>Software:</h3>
-        <li>Creative Cloud, Microsoft Office, Google Workspace</li>
-
+      <ul class="plain-list">
+        <li><strong>Programming Languages:</strong> HTML, CSS, Javascript, Java, Python, C</li>
+        <li><strong>Tools and Frameworks:</strong> GitHub, Unity, Jupyter, MongoDB Atlas</li>
+        <li><strong>Software:</strong> Creative Cloud, Microsoft Office, Google Workspace</li>
       </ul>
     </section>
-
+ 
+    <section id="photography">
+      <h2>Photography</h2>
+      <p class="section-intro">As mentioned above, I also enjoy dabbling in photography, here are some photos I have taken.</p>
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img src="images/rotary-lookout-point.jpg" alt="rotary lookout point, saint martin fr">
+          <figcaption>Rotary Lookout Point, Saint-Martin</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/phipps-chandelier.jpg" alt="phipps conservatory main chandelier, pittsburgh pa">
+          <figcaption>Glass chandelier, Phipps Conservatory</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/costa-fortuna.jpg" alt="cruise ship costa fortuna at sunset, port of sint-maarten, dutch antilles">
+          <figcaption>Costa Fortuna, Port of Sint Maarten</figcaption>
+        </figure>
+      </div>
+    </section>
+ 
     <section id="resume">
       <h2>Resume</h2>
-      <a href="myresume.pdf" target="_blank">Click here to view my resume</a>
+      <br>
+      <a class="button" href="myresume.pdf" target="_blank">Click here to view my resume</a>
     </section>
-
+ 
     <section id="contact">
       <h2>Contact Me</h2>
-      <!-- TODO: Replace href="#" with a real link (e.g., mailto:you@example.com or your LinkedIn URL) -->
-      <!-- TODO: Replace the link text with something descriptive, e.g. "Email me" or "LinkedIn" -->
-      <p><a href=mailto:eriklehmann2007@gmail.com>Email me here</a></p>
-      <p><a href=https://github.com/eml249>View my GitHub</a></p>
-      <p><a href=https://www.linkedin.com/in/eriklehmann2007>Connect with me on LinkedIn</a></p>
+      <ul class="contact-links">
+        <li><a href="mailto:eriklehmann2007@gmail.com">Email me here</a></li>
+        <li><a href="https://github.com/eml249">View my GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/eriklehmann2007">Connect with me on LinkedIn</a></li>
+      </ul>
     </section>
-
+ 
   </main>
-
+ 
   <footer>
     <p>&copy; Erik Lehmann</p>
   </footer>
-
+ 
 </body>
-
+ 
 </html>
